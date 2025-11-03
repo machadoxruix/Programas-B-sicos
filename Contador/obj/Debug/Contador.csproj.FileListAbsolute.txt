@@ -1,0 +1,10 @@
+D:\cole\Lab de programacion\visual\Contador\bin\Debug\Contador.exe.config
+D:\cole\Lab de programacion\visual\Contador\bin\Debug\Contador.exe
+D:\cole\Lab de programacion\visual\Contador\bin\Debug\Contador.pdb
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.csproj.AssemblyReference.cache
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.Form1.resources
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.Properties.Resources.resources
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.csproj.GenerateResource.cache
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.csproj.CoreCompileInputs.cache
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.exe
+D:\cole\Lab de programacion\visual\Contador\obj\Debug\Contador.pdb

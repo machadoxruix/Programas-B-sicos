@@ -1,0 +1,20 @@
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\cole\Lab de programacion\Nueva carpeta\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\cole\Lab de programacion\visual\Calculadora\bin\Debug\WindowsFormsApp1.exe.config
+D:\cole\Lab de programacion\visual\Calculadora\bin\Debug\WindowsFormsApp1.exe
+D:\cole\Lab de programacion\visual\Calculadora\bin\Debug\WindowsFormsApp1.pdb
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.exe
+D:\cole\Lab de programacion\visual\Calculadora\obj\Debug\WindowsFormsApp1.pdb
